@@ -1,0 +1,50 @@
+﻿Model,Order ID,Item,Qty,Unit,Storage,X mm,Y mm,Z mm,Solids,CAD,Visual,CAD assumptions
+P01,P01,ESP32 development boards,2,piece,B,52.0,28.0,12.95,102,step/P01.step,../design/Components/GLB/P01.glb,"30-pin example. 2.54 pin pitch, 25.4 between rows. USB end at -X."
+P02,P02,0.96″ SSD1306 OLED display,1,piece,A,27.0,27.0,11.56,13,step/P02.step,../design/Components/GLB/P02.glb,27 mm PCB with four 2.2 mm corner holes. Four pins on +Y edge.
+P13,P13,EC11 rotary encoder with knob,1,piece,A,33.0,19.0,28.95,11,step/P13.step,../design/Components/GLB/P13.glb,Five pins. Nominal knob axis at X +6. Board extends to X +16.5.
+P14,P14,Two-axis joystick with cap,1,piece,B,40.0,26.0,30.58,14,step/P14.step,../design/Components/GLB/P14.glb,Neutral cap position only. Check swept clearance and switch travel.
+P12,P12,8-pixel WS2812 RGB LED board,1,piece,UR front,51.0,10.0,3.48,17,step/P12.step,../design/Components/GLB/P12.glb,"Eight LED packages on 5.73 centres, three contacts at each end."
+P33,P33,Active buzzer module,1,piece,UR front,29.0,15.0,12.92,7,step/P33.step,../design/Components/GLB/P33.glb,"Three-pin module. Active-low behavior is a BOM selection, not simulated."
+P08,P08,QMI8658 accelerometer + gyroscope,1,piece,UR front,17.0,25.0,4.1,13,step/P08.step,../design/Components/GLB/P08.glb,Representative 17 × 18 PCB. 6 right-angle pins. Confirm vendor revision.
+P09,P09,HC-SR04 ultrasonic distance sensor,1,piece,UR front,45.0,27.0,13.6,15,step/P09.step,../design/Components/GLB/P09.glb,Transducer diameter 16 on 26 centres. Pin edge at -Y. Check PCB revision.
+P10,P10,DHT11 temperature + humidity sensor,1,piece,UR front,16.0,34.0,8.0,6,step/P10.step,../design/Components/GLB/P10.glb,Representative 16 × 27 PCB. 3 right-angle pins. Confirm vendor revision.
+P11,P11,Microphone / sound detector,1,piece,UR front,16.0,44.0,11.74,11,step/P11.step,../design/Components/GLB/P11.glb,Representative 16 × 37 PCB. 4 right-angle pins. Confirm vendor revision.
+P34,P34,KY-018 light sensor,1,piece,UR front,15.0,25.0,6.78,15,step/P34.step,../design/Components/GLB/P34.glb,Representative 15 × 18 PCB. 3 right-angle pins. Confirm vendor revision.
+P35,P35,TCRT5000 line sensors,2,piece,UR front,14.0,41.0,9.5,11,step/P35.step,../design/Components/GLB/P35.glb,Representative 14 × 34 PCB. 3 right-angle pins. Confirm vendor revision.
+P03,P03,SG90 positional micro servos,4,piece,E + D (horns),32.4,12.3,28.47,2,step/P03.step,../design/Components/GLB/P03.glb,Servo body with 27.5 mounting pitch. Shaft at X −5.48. Horn kit and lead modeled separately.
+P24,P24,Pan-and-tilt bracket with screws,1,set,E,68.25,42.0,30.5,11,step/P24.step,../design/Components/GLB/P24.glb,Disassembled reference set with four loose screws. Check the purchased servo frame.
+P04,P04,3–6 V TT geared DC motors,2,piece,C,40.0,66.0,22.0,8,step/P04.step,../design/Components/GLB/P04.glb,"Axle along X through local origin. 40 span, Ø5.34 nominal. M3 holes 14.9 apart."
+P37,P37,Pairs of motor leads,2,pair,C,42.0,29.46,2.91,8,step/P37.step,../design/Components/GLB/P37.glb,One red/black pair. Coiled layout proxy. Count once per motor.
+P05,P05,65 mm rubber wheels,2,piece,D,26.0,65.0,65.0,4,step/P05.step,../design/Components/GLB/P05.glb,"Axle along X. 26 overall width, 65 tread diameter. Smooth 5.4 bore proxy, confirm flats."
+P06,P06,DRV8833 dual motor driver,1,piece,B,26.0,20.0,10.96,58,step/P06.step,../design/Components/GLB/P06.glb,Two rows of eight pins. 16.6 between rows. Carrier boards vary.
+P26,P26,TT motor mounting brackets,2,piece,C,12.0,37.0,22.0,1,step/P26.step,../design/Components/GLB/P26.glb,1.36 L bracket. Vertical hole pattern 20 × 14.6. Check actual pattern against motor.
+P25,P25,M3 brass standoffs,10,piece,F,6.351,5.5,16.0,2,step/P25.step,../design/Components/GLB/P25.glb,"5.5 across flats, 10 barrel plus 6 stud. Threads simplified."
+P38a,P38,M3 screws,12,piece,F,5.58,5.58,12.05,1,step/P38a.step,../design/Components/GLB/P38a.glb,10 under head. Smooth major diameter with a cross recess. Check length.
+P38b,P38,M3 nuts,12,piece,F,6.351,5.5,2.4,1,step/P38b.step,../design/Components/GLB/P38b.glb,"5.5 across flats, 2.4 high. Smooth bore for positioning on the simplified screw."
+P15,P15,400-point solderless breadboards,2,piece,B,83.0,55.0,9.0,9,step/P15.step,../design/Components/GLB/P15.glb,400 socket centres on 2.54 pitch. Round blind holes stand in for spring sockets.
+P16,P16,5 × 7 cm solderable perfboards,2,piece,B,70.0,50.0,1.7,1,step/P16.step,../design/Components/GLB/P16.glb,26 × 18 holes. 2.54 grid with Ø0.94 through bores. Pads omitted.
+P17a,P17,Male-to-male jumpers,40,wire,UL back,236.7,2.45,2.45,5,step/P17a.step,../design/Components/GLB/P17a.glb,One straight lead. 200 jacket between 12.5 housings. Male pins project 5.85.
+P17b,P17,Male-to-female jumpers,40,wire,UL back,230.85,2.45,2.45,4,step/P17b.step,../design/Components/GLB/P17b.glb,One straight lead. 200 jacket between 12.5 housings. Male pins project 5.85.
+P17c,P17,Female-to-female jumpers,40,wire,UL back,225.0,2.45,2.45,3,step/P17c.step,../design/Components/GLB/P17c.glb,One straight lead. 200 jacket between 12.5 housings. Male pins project 5.85.
+P19,P19,USB-A to USB-C data cables,2,piece,UL front,88.32,45.92,13.94,11,step/P19.step,../design/Components/GLB/P19.glb,Coiled USB cable envelope. Four turns shown schematically. No data or power qualification.
+P20,P20,Switched 4-AA holder with leads,1,piece,A,64.0,60.0,18.97,16,step/P20.step,../design/Components/GLB/P20.glb,Closed switched holder. No cells installed. Leads shown stowed within the outline.
+P21,P21,LM2596 adjustable step-down board,1,piece,UR front,45.0,23.0,12.9,10,step/P21.step,../design/Components/GLB/P21.glb,45 × 23 carrier. Four terminal holes. Verify the supplier layout and inductor height.
+P22,P22,Protected power harness,1,set,UL front,62.0,30.7,15.51,20,step/P22.step,../design/Components/GLB/P22.glb,"Provisional layout only. Switch, fuse holder, paired terminals. Ratings and wiring pending."
+P23,P23,Logic-level interface set,1,set,F,26.3,30.4,6.72,51,step/P23.step,../design/Components/GLB/P23.glb,"Provisional set. One 74AHCT125, two short resistors and two ceramic discs."
+P36,P36,Three-pin servo breakout adapters,4,piece,UR front,26.0,14.0,9.98,16,step/P36.step,../design/Components/GLB/P36.glb,Provisional board with terminal block and 2 × 3 pins. Confirm before drilling.
+P27,P27,5 mm LEDs in five colors,20,piece,UR back,5.8,33.0,5.8,5,step/P27.step,../design/Components/GLB/P27.glb,"Single 5 mm LED with 5.8 flange. Twenty devices in kit, four each of five colours."
+P28,P28,"Assorted ¼ W, 1% resistors",56,piece,F,52.0,2.52,2.52,8,step/P28.step,../design/Components/GLB/P28.glb,52 overall along X. Colour bands are illustrative.
+P29,P29,Assorted ceramic capacitors,30,piece,F,7.0,26.0,3.62,3,step/P29.step,../design/Components/GLB/P29.glb,7 mm dipped disk. Assumed 2.54 lead pitch. Value and voltage unselected.
+P30,P30,Momentary pushbuttons,10,piece,F,6.0,7.4,8.45,11,step/P30.step,../design/Components/GLB/P30.glb,"Four leads. 5 mm above board, 3.45 mm pins."
+P31a,P31,Logic-level MOSFETs,2,piece,F,29.0,10.25,4.54,5,step/P31a.step,../design/Components/GLB/P31a.glb,Uninsulated TO-220 mechanical example. Verify the actual tab and pinout.
+P31b,P31,NPN transistors,4,piece,F,21.0,4.8,3.72,4,step/P31b.step,../design/Components/GLB/P31b.glb,TO-92 with the flat up. 1.27 pin pitch. Electrical pin order unspecified.
+P31c,P31,Rectifier diodes,6,piece,F,52.0,2.74,2.74,4,step/P31c.step,../design/Components/GLB/P31c.glb,52 overall along X. Cathode band at the negative X end of the drawing.
+P31d,P31,Electrolytic capacitors,4,piece,F,28.0,8.0,8.0,4,step/P31d.step,../design/Components/GLB/P31d.glb,Largest modeled variant. 8 mm body with untrimmed leads.
+P39,P39,10 kΩ potentiometers,2,piece,A,16.0,22.0,25.5,11,step/P39.step,../design/Components/GLB/P39.glb,"16 mm body, M7 bushing and 6 mm shaft. Washer and panel nut shown fitted."
+P40,P40,PNP transistors,2,piece,F,21.0,4.8,3.72,4,step/P40.step,../design/Components/GLB/P40.glb,TO-92 with the flat up. 1.27 pin pitch. Electrical pin order unspecified.
+P41,P41,1N4148 signal diodes,4,piece,F,51.0,1.93,1.93,4,step/P41.step,../design/Components/GLB/P41.glb,51 overall along X. Cathode band at the negative X end of the drawing.
+P42,P42,NE555 timer ICs,2,piece,F,9.72,7.89,6.72,17,step/P42.step,../design/Components/GLB/P42.glb,DIP-8 with 7.62 row spacing and 2.54 pin pitch. Index mark by pin 1.
+P43,P43,LM358 dual operational amplifier,1,piece,F,9.72,7.89,6.72,17,step/P43.step,../design/Components/GLB/P43.glb,DIP-8 with 7.62 row spacing and 2.54 pin pitch. Index mark by pin 1.
+P44,P44,74HC595 shift register,1,piece,F,19.3,7.89,6.72,33,step/P44.step,../design/Components/GLB/P44.glb,DIP-16 with 7.62 row spacing and 2.54 pin pitch. Index mark by pin 1.
+P45,P45,Slide switches,2,piece,F,24.0,6.5,15.0,6,step/P45.step,../design/Components/GLB/P45.glb,24 × 6.5 flange. Two 2.4 bores at 19 centres. Lever offset 2 to the left.
+P46,P46,Pin header strips,2,strip,F,101.6,11.54,2.54,120,step/P46.step,../design/Components/GLB/P46.glb,One straight 1 × 40 male strip on a 2.54 pitch. Pins lie along Y.
