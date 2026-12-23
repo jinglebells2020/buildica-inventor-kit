@@ -1,0 +1,11 @@
+﻿Job,Printer,Filament,Contents,Pieces,Estimated seconds,PLA Matte g,Project
+P1,P1S,Cream,Branded left half only,1,10405,174.07,P1-Cream-Left-base.3mf
+P2,P1S,Cream,B controller and F supply,2,10230,130.94,P2-Cream-Cream-bins.3mf
+P3,P1S,Tomato,"A drive, E servo and S panel",3,11766,151.99,P3-Tomato-Red-bins.3mf
+P4,P1S,Tomato,"Upper tray, long case and lid",3,12994,210.23,P4-Tomato-Red-tray.3mf
+X1,X2D,Grass,D mounting grid,1,5600,66.42,X1-Grass-Wheel-bin.3mf
+X2,X2D,Ink,"2 rails, 2 guides, skid and 4 washers",9,2666,18.81,X2-Ink-Small-fittings.3mf
+X3,X2D,Sunflower,"Grid half, P panel, sonar head and pointer",4,11130,122.41,X3-Sunflower-Left-cap.3mf
+X4,X2D,Sunflower,"Grid half, C sonar bin and 4 links",6,12808,157.16,X4-Sunflower-Right-cap.3mf
+X5,X2D,Sunflower,"Upper tray, small case, lid and drive bridge",4,13372,221.47,X5-Sunflower-Yellow-tray.3mf
+00,X2D,Sunflower,58 × 38 mm base corner,1,938,8.42,00-Sunflower-Release-check.3mf

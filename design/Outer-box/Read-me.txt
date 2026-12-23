@@ -1,0 +1,74 @@
+Buildica   /   Outer box for the X2D
+12 × 9 inch footprint   •   R5 corners   •   All dimensions in mm
+
+The front of the left half carries the supplied Buildica lettering and
+Glim in a single-colour recess. The right half is the standard unperforated
+R5 version. Anyone who already has that right half can reuse it.
+
+FIRST PRINT   /   Fit-test/Test-plate.3mf
+
+Print this small plate before committing to either half. It includes
+five pieces. Individual STL files in Fit-test let you check one at a time.
+
+• Logo-test is a full-size section of the front wall. View it in sideways
+  light. Inspect Glim’s smile, the dots on the letters and the small gap
+  between the c and a. The closest approach is about 0.14 mm. Those edges
+  can merge on an FDM printer. A finer nozzle can help. Use the same
+  settings on the test and the tray.
+• Lower Key-B onto Key-A on a flat surface. They should lie flush. Check
+  for first-layer flare if they bind.
+• Slip the 2 mm Gauge over Tab-sample. It should settle onto the rim and
+  lift off freely. The tip stands 0.8 mm above this printed gauge.
+
+PRINT THE BOX   /   Two plates, one part per plate
+
+Open Plates/01-Buildica-left.3mf and Plates/02-Right.3mf separately.
+Import as geometry in Bambu Studio. Choose the X2D main nozzle and the
+correct build plate. Use 100% scale. The STL folder is an alternative
+to these same two plates.
+
+Start with single-colour PLA, a 0.4 mm nozzle, 0.20 mm layers, four
+walls, four top and bottom layers, and 15% infill. For more detail
+try 0.12 mm layers on the sample. Keep the floor flat against the bed.
+Place the print seam away from the artwork. Preview the lettering and
+tabs in your slicer. Supports should be off. Check the bed limits after
+adding any brim.
+
+JOIN THE HALVES
+
+Set the branded left half down with the design facing you. Align the
+right half above the five floor keys. Lower it vertically, then check
+that the floors sit flush and the finished base measures 304.8 × 228.6.
+
+For a reversible joint use the base clips in Half-tray/Clips and follow
+their separate fit instructions. Support both halves from below. Keep the
+halves unglued if you plan to use the right half as a rover chassis.
+
+The shell alone has a 4 mm lip on all sides, rounded 5 mm base corners,
+3 mm floor and 3 mm walls. The opening is 290.8 × 214.6. The rim is 43 mm
+above the underside. Its six location tabs rise 2.8 mm to an overall
+height of 45.8 mm. The tabs position the removable top and do not latch.
+
+SOURCE AND CHECKS
+
+Buildica-R5.step contains the two editable solids in assembled positions.
+The engraving is 104 mm wide by about 24.45 mm high. It sits on the
+front left wall and is 0.40 mm deep, leaving 2.60 mm of wall. The artwork
+uses the original SVG lettering, mascot outlines and face. Coloured fills
+become the uncut face of the material. No fonts are required.
+
+Direct CAD comparison with the original R5 confirmed that the only change
+is the recessed artwork on the left. The two STEP solids and three 3MF
+plates were read back. The six tab profiles and plate placements were
+checked. All seven STL meshes passed topology and horizontal cross-section
+checks at 0.20 mm increments. Each tray half has at least 13.7 mm of
+clearance from the 256 mm square main-nozzle boundary before a brim.
+These digital checks do not establish the physical fit or finish.
+
+For a rebuild, install the packages listed in Source/requirements.txt.
+Run this command inside Source using Python 3.12.
+
+    python build.py Rebuilt
+
+Source/logo.svg is the supplied vector artwork. Source/brand.py derives
+the relief from its paths. Source/tray.py is the original R5 geometry.

@@ -1,0 +1,107 @@
+BUILDICA INVENTOR KIT     /     BOTH LAYERS     /     X2D
+
+The jumpers go at the back of the yellow lift-out tray. The two small cases
+stay in bin F underneath the red tray. Face the front Buildica wordmark.
+The example with jumpers in F was an alternative use of that bin.
+
+If you have the six bins and both organizers, only the files in X2D are new.
+This design keeps the 304.8 × 228.6 base, six tabs and 2 mm cap. You can remove
+the two upper trays together or separately. Each lifts straight off. With them
+in place, the highest tab reaches 73.8 mm from the underside, up from 45.8.
+
+FIRST   /   CHECK YOUR PARTS
+
+1  Open Find-a-part.html locally. Search by part name, order code or pocket.
+   Save the checklist as CSV before reloading. Pack-list.csv has all 49 lines.
+2  Print pages 3–5 of Packing-guide.pdf at 100% on A4. Verify the 50 mm mark.
+   Lay out your own components with thin protection within the rectangles.
+   Check the thickness as well. See Checks/F/F-guide.txt for the two cases.
+3  Check the two wheels in D, the cable bundle and the resistors before a full
+   print. The jumper bundle needs flexible leads which fan out near the plugs.
+   Keep each 40-wire ribbon together. Nest all three with M–M inside and F–F
+   outside the bend. Allow about 60–70 mm of free fan-out near each end.
+   Check your wire manufacturer's bend limits. R7 is the assumed inner
+   centreline radius. Do not crease bonded ribbons or press down on the lid.
+   Packed target up to 126 × 104 × 23, including the card and band. Larger or
+   stiffer cables need a new fit test. One USB coil gets 50.6 × 96 × 20.
+4  Keep two cases in F. Stagger the untaped 52 mm resistors as described in
+   Checks/F. Longer taped parts need another trial. The two short spare pockets
+   are S6 and S7. P29 sits above the closed cases. Keep that packet within
+   114 × 57 × 5. Fit screws and nuts as pairs. Avoid retail bags and bulky seals.
+5  Examples of assumed supplier parts include the P22 harness at 36 × 74 × 22,
+   P23 at one DIP plus two resistors and two bypass capacitors, four P36 adapter
+   packets at 30 × 18.4 × 13 each, and P38 M3 × 10 screws. Recheck all real
+   parts with their sleeves. Disconnect power, remove cells and shield pins.
+   ESD-sensitive parts need suitable protective packaging. Photos show
+   representative parts, with some protective packaging hidden for clarity.
+
+PRINT   /   EXISTING R5 BOX
+
+Start with X2D/00-Tab-check.3mf. Use its peg with the small rim section, then
+try that section over your real box tab. Test its upper tab with the included
+gauge. The rim should sit flat and lift without pulling the box up. Inspect
+the 3.8 mm pocket bridge. Clear droop and first-layer flare if needed.
+
+Print X2D/01-Half-print-twice.3mf on TWO separate runs. Use one part each in
+sunflower and tomato. The same geometry works for both. Keep the base flat
+and choose the X2D main nozzle at 100%, 0.4 mm nozzle, 0.20 mm layers, four
+perimeters, four top and bottom layers, 15% infill, supports off. Choose your
+actual build plate and material. Use the estimated weight from your slicer.
+The 3MFs carry geometry only. Half.stl is the same part. Peg, Gauge and Rim
+are the three test pieces. Do not print the STEP assembly as one solid.
+
+The long straight centre walls face each other. Turn the second copy 180°
+in plan. Fit the three underside pockets of each half over three existing
+tabs. The supports are on the box rim. The centre gap is 0.8. The printed
+floor can flex under weight. Verify that it seats without touching the bins,
+that the lid lies flat and that nothing loads the electronics. Lift each
+half with both hands. No latches or hinge. Carry upright from the base.
+The plastic prototype cap is for fit checks. Use a cutting mat on a bench
+for blade work.
+
+PRINT   /   STARTING FROM SCRATCH
+
+../design contains the previously released geometry plates for the base,
+six bins and production accessories (01–04), both cases and grid lid. Use
+these once only if needed. Outer-box/Plates holds the two shell prints.
+In Cap/X2D use the check first, then Left-Grid and Right-Grid. Assemble
+the keyed cap seam away from the box. Bond the seam for a one-piece lift.
+Test files and alternate project builds do not count as stored contents.
+The extra rover half, its clamps, project-only fasteners beyond the inventory,
+retail packaging, spare samples, AA cells and a second lid are outside this plan.
+
+CHECKS   /   DIMENSIONS IN MM
+
+The fit study covers six original bins, 18 other standard production pieces,
+two sliding organizers and their lids, all items listed in Pack-list.csv,
+the new upper trays and a cap. The renders show placement. Closed packets
+represent their contents. The allocation checks use modeled sizes and packed
+volumes. They do not simulate wire stiffness, printed tolerances, pin forces,
+shock, flex or a real pack-out. The 1.5 mm minimum nominal clearance over the
+B packet and 2 mm over seated P and S panels need a physical check.
+
+Positions.csv uses the centre of the shell underside as the origin, with +Y
+toward the back. Width is along X, depth along Y and Z is the base elevation.
+C, D, E and F have separate checks relative to their own bin undersides.
+The full view is closed. Stack.glb separates layers, Upper.glb shows both
+new trays and Ribbon.glb shows the 120-wire bundle. GLBs are for viewing.
+
+REBUILD   /   OPTIONAL
+
+Use a working copy. Python 3.12 with CadQuery 2.7, NumPy 2, lib3mf 2.5,
+SciPy and VTK. Source/deck.py writes the new print pieces and tests them
+against the existing tray and cap. Source/layout.py writes the upper and
+A/B positions. The CAD clearance checks use the included reference models.
+From this folder run
+
+    python Source/deck.py
+    python Source/sections.py STL --csv Checks/Layer-audit.csv
+    python Source/layout.py
+    python Checks/Motion/check.py ../design/Print/STEP/Parts
+    python Checks/F/Check-F.py ../design
+    python Checks/Jumper/Source/leads.py
+    python Source/verify.py
+
+The remaining electronic reference dimensions in Checks/dims.json are from
+the earlier component models. See Checks/Jumper/Source/Readme.txt for the
+separate Blender ribbon model. Use the supplied output files to skip rebuilding.

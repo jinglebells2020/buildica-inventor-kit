@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.FCStd[0-9]*
+*.FCBak
+*.blend[0-9]*
+*.bak
+.DS_Store
+Thumbs.db
+*.log
+design/CAD/lib/
+out/

@@ -1,0 +1,128 @@
+Buildica   /   Right half as a rover   /   R2
+12 × 9 inch R5 chassis     •     Bambu Lab X2D     •     Millimetres
+
+Each TT motor sits between a saddle and a reusable clamp bar. Two screws
+release the bar from below. The saddle can stay on the tray. There are no
+disposable motor fasteners. The original six floor holes and all shell
+walls are unchanged from the first half-shell rover.
+
+START WITH ONE MOTOR
+
+1. Print Fit-test/One-motor-X2D.3mf. It contains a 3 mm sample floor,
+   a left saddle and one of the two identical bars. Use the two JPGs in
+   Fit-test to identify the pieces. Repeat the assembly steps below on
+   this sample before committing to the chassis. The floor sample stands
+   in for the tray. Keep the saddle and bar for the build if they fit.
+2. For the X2D, import the 3MF as geometry at 100%. Use the main nozzle
+   and print by layer in the supplied positions. Start with a 0.4 mm
+   nozzle, 0.20 mm layers, 4 walls and 25% infill. PETG or PLA is suitable
+   for a low-speed trial. Preview with supports off. The saddles print
+   tray-face down with two short bridges at the nut recesses. Check for
+   sag and debris. The nuts must fit flat and the screws must turn freely.
+3. Test both physical motors in the one-side assembly. Confirm that the
+   leads can exit freely, the wheel clears the saddle and the motor does
+   not shift when turned by hand. Disconnect power during all assembly.
+
+CHOOSE ONE BUILD ROUTE
+
+• Starting fresh     Half-shell-X2D.3mf
+  One plate with the six printed parts. It includes a spare right half
+  with mounting holes. Leave your existing box intact.
+• Reusing a first-generation rover half     Hardware-only-X2D.3mf
+  One plate with both saddles, two bars and a skid. The old skid fits.
+• Reusing a successful test or selected pieces     STL
+  Use one Tray-R, one Skid, one Saddle-L, one Saddle-R and two copies of
+  Clamp-print-2. Omit anything you already have. Test-floor is for trials.
+
+The STEP file shows the six plastic pieces assembled. The printed parts
+require the following purchased hardware. Check screw length under the
+head before relying on the P38 assortment. Standard M3 machine threads
+are used throughout. No self-tapping screws are required.
+
+Qty     Item                                  Use
+  2     P04 TT motors with P37 leads          One per saddle
+  2     P05 matching Ø65 wheels               Fit the outer shafts
+  6     M3 × 12 button-head screws             Four saddle and two skid bolts
+  4     M3 × 30 button-head screws             Two per clamp bar
+ 10     M3 hex nuts, 5.5 AF × 2.4 thick       Four captive and six exposed
+
+The one-side trial takes one motor, one wheel, two screws of each length
+and four nuts from that list. Reuse all hardware. The P26 brackets can
+stay in storage. Secure the electrical equipment separately using suitable
+nonconductive reusable mounts. Confirm the power and control system before
+connecting motors. This subassembly covers the mechanics.
+
+HOW THE CLAMPS GO TOGETHER
+
+View the tray from above, with its open keyed edge on the left and the
+wheel end at the bottom of the page. Forward is toward the wheels.
+Use a padded support and remove the lid, insert and all loose contents.
+
+1. Put two standard M3 nuts in the hex pockets on the broad flat face of
+   each saddle. Check that the nuts seat square and remain below the face.
+   The big round post at the opposite face goes toward the wheel end.
+2. Hold the flat saddle face against the underside of the tray or sample
+   floor. The screw flange with two small holes points toward the centre
+   of the tray. The floor closes the nut pockets. Drop two M3 × 12 screws
+   through the floor and flange. Fit the exposed nuts from below. Tighten
+   only until secure. Mount the skid on its rear hole pair in the same
+   way, with its rounded end toward the ground.
+3. Nest the flat gearbox face against the saddle. The gear nose goes into
+   the shallow recess in front. The metal motor can sits on the raised
+   pad at the rear. Set the axle centres 57.3 mm behind the front base
+   edge, or 25 mm behind the front edge of the sample floor. Lead the
+   two wires out beside the rear post. Keep them away from shafts and
+   the clamping faces.
+4. Fit the bar with the large post facing the large saddle post and its
+   outside flat face toward the ground. The rear pad bears on the can.
+   Insert two M3 × 30 screws from below into the captured nuts. Start
+   both threads by hand. Tighten evenly until the motor stays put. A gap
+   of about 0.8 mm between the round posts is normal. Leave it open.
+   Stop if the motor twists, either shell deforms, a screw bottoms out
+   against the tray or the shaft binds. Recheck before every session.
+5. Push the wheel onto its matching axle. Check free movement by hand.
+   If there is rubbing, inadequate hub engagement or play, correct the
+   fit before powering up. Check under load as well as on the bench.
+
+Secure the heaviest parts low on the centreline just behind the drive
+axle. Stay inside the support triangle between the wheels and skid. Route
+the leads toward the open side behind the wheels. Keep all components
+clear of moving parts and the exposed edges. Test initially with wheels
+raised. Use a smooth, level surface for brief low-speed trials. The skid
+slides on the floor. Avoid stairs, carpet and heavy payloads.
+
+SWAPPING A MOTOR AND RETURNING TO STORAGE
+
+Power off and remove the battery. Support the chassis, remove the wheel,
+disconnect the leads and support the motor. Undo the two M3 × 30 bar
+screws from below. Lift off the bar and withdraw the motor straight out.
+Leave the saddle attached for the replacement motor.
+
+To return to storage, remove the complete running gear using the six
+short screws. Catch each pair of captive nuts if the motor bar has been
+removed. Floor holes stay open, so bag small parts. For a reversible
+tabletop joint see Clips/Read-me.txt. The clips come off for driving.
+Support both halves underneath when moving a dry-fitted box.
+
+EXISTING UNDRILLED TRAY ONLY
+
+Use the unglued right half of the 304.8 × 228.6 R5 box. Drilling is
+permanent. The supplied new tray avoids altering a finished box. Never
+cut apart a glued box. For a retrofit, mark these six Ø3.5 through holes
+on the floor only. Measure from the straight open edge ignoring key
+recesses and from the outer edge of the front base lip. The walls are
+4 mm inboard. Check the bolt pattern against the printed parts first.
+
+                 From left      From front
+Left saddle        28.5            67.3
+Left saddle        28.5            99.3
+Right saddle      123.9            67.3
+Right saddle      123.9            99.3
+Skid               60.2           199.3
+Skid               92.2           199.3
+
+For manual drilling, remove all contents, clamp the empty shell on a
+backing board and wear eye protection. Deburr both faces and clear dust.
+
+See Verification.txt for nominal dimensions and test limits. Source
+contains the parametric build code and the R5 shell generator.

@@ -1,0 +1,56 @@
+BUILDICA    /    F     Small components
+
+Face the case with the sliding lid opening on your right. The uninterrupted
+channel goes at the back. Front pockets are numbered from left to right.
+All dimensions are maximum packed sizes in mm, including thin sleeves.
+
+BOTTOM CASE   /   Long, five pockets
+L1  Back      Lay 2 P46 headers flat, stacked with a thin separator.
+              Above them place 6 P31c rectifiers on the left and 4 P41
+              signal diodes on the right, each group in its own sleeve.
+L2  Middle    On the left, 2 P42 timers, 1 P43 amplifier, 1 P44 shift
+              register and the P23 buffer in a strip of conductive IC foam.
+              On the right, 2 P31a MOSFETs in a separate shielding sleeve.
+L3  Front     1 P45 slide switch on its side.
+L4            10 P30 pushbuttons in 2 rows of 5, each 6 mm side along X.
+L5            1 P45 slide switch on its side.
+
+TOP CASE   /   Small, seven pockets
+S1  Back      56 P28 resistors in one 110 × 17.5 × 9.9 sleeve. Stagger
+              the bodies along the channel. Keep each value identified.
+S2  Middle    P23 divider and bypass parts, 2 resistors and 2 ceramic
+              discs assumed. The buffer goes in L2.
+S3            4 P31d electrolytics on their sides, 2 by 2.
+S4  Front     4 P31b NPN transistors.
+S5            2 P40 PNP transistors. Keep them separate from the NPNs.
+S6, S7        Spare.
+
+AROUND THE CLOSED CASES
+Centre both cases in F. Add the two hardware sleeves upright, one at each
+short end, between the corner posts. The top packet lies flat on the lid.
+Remove all three sleeves before lifting the cases.
+
+Left     10 P25 standoffs in 5 rows of 2. Sleeve 8 × 39 × 31.
+Right    12 P38 M3 × 10 screws with 1 of the 12 nuts threaded on each.
+         Place in 4 rows of 3. Sleeve 8 × 43 × 31.
+Top      30 P29 ceramic capacitors in 2 rows of 15. Sleeve 114 × 57 × 5.
+         Lay them flat, with the leads running front to back.
+
+FIRST PACKING TEST
+Use thin, labelled protection and measure each filled packet. The CSV lists
+all 16 allowances. Keep each case pocket at or below 10 mm filled height.
+Seat DIP pins evenly about 3 mm into 5 mm IC foam. Use ESD shielding for
+sensitive parts. Keep conductive foam away from batteries and powered boards.
+
+The tightest test is the resistor sleeve. The packing example uses untaped
+52 mm resistors with bodies up to 2.52 mm across. Arrange four groups of
+14, each in layers of 5, 5 and 4, with the groups' body centres roughly
+28 and 15 mm either side of the channel midpoint. Offset adjacent rows
+so the leads nest. Check actual lead length and tape before filling.
+Do not trim or force parts to fit. Also check the P29 discs including leads
+(7.1 × 26.2 × 3.7 each), P31d cans (28.1 × 8.1 × 8.1) and header strips
+(101.6 × 11.6 × 2.6). Larger packages, tape or extra seals can exceed the
+allowances. The fit check uses example parts. Physical fit remains untested.
+
+Check-F.py reproduces the packet checks with Python 3. Run it with the path
+to the complete Buildica folder and CadQuery 2.7 for the STEP and count checks.

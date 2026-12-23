@@ -1,0 +1,56 @@
+OPTIONAL   /   Removable storage clips for the 12 × 9 in R5 box
+
+For using the two halves together on a table between projects. The five
+floor keys locate the halves. Two long friction clips hold their meeting
+edges down. Four small feet keep the base level. All six pull off before
+the right half becomes the rover. They sit on the narrow 4 mm base lip
+below the walls and leave the mat and insert clear. No glue is needed.
+
+01   Test first
+
+Print Test.3mf once in PETG. For the X2D use the main nozzle at 100%,
+0.20 mm layers, 4 walls and supports off. The outer back faces the bed
+with the two jaws pointing upward. Leave the open channels free of brim
+or support material. Use the same setup for the full clips.
+
+Identify the test pieces by their length along the edge.
+
+  10 mm long     Firm         2.90 mm jaw gap
+  14 mm long     Standard     3.00 mm jaw gap
+  18 mm long     Relaxed      3.10 mm jaw gap
+
+Try Standard on a straight length of the 3 mm base lip. Orient the broad
+flat lower jaw under the floor and the sloped spring tongue above it.
+Slide on horizontally until the small centre rib contacts the outside
+edge. A slight spring resistance should hold it when released. Use Firm
+if Standard slides freely. Try Relaxed if Standard jams. The 2.90 mm
+option relies on up to 0.10 mm of flex on a nominal lip. Relaxed suits
+oversize prints only. Pick the loosest fit that still grips. Stop if the
+lip bows, the clip cracks, or the plastic turns white. A 48 mm clip takes
+more force than a short sample. If none grip safely, omit the clips.
+
+02   Pick one complete set
+
+Print only one of Firm.3mf, Standard.3mf or Relaxed.3mf. Each file
+includes two 48 mm bridges and four 18 mm feet. If using the STL folder,
+choose the corresponding Bridge file twice and the Foot file four times.
+Standard-position.step shows all six in place in the original box's
+assembly coordinates. The sample STLs in Samples are for testing only.
+
+03   Join on a level table
+
+Remove running gear, cables and fasteners first. Place one short foot near
+each end of both long base edges. Centre each foot 30.4 mm in from the
+nearest short end and keep it on the straight edge. Lower the right tray
+half onto the five floor keys of the left. Seat the joint flush. Slide one
+long bridge onto the middle of each long edge, spanning 24 mm on either
+side of the seam. Each bridge grips both halves. The feet and bridges
+raise the underside 2 mm. Refit the storage insert and removable mat.
+
+Pull all the clips straight out to disassemble, supporting both halves.
+Remove the insert before lifting the right half off its keys.
+
+These clips provide table-top alignment only. They do not lock the lid or
+make a carrying latch. Support both halves from beneath whenever moving
+the box. Keep heavy loads away from the centre seam. The printed spring
+fit, long-term grip and wear have not been physically tested.

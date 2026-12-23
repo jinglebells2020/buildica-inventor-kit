@@ -1,0 +1,63 @@
+BUILDICA   /   INVENTOR KIT   /   X2D
+
+This folder documents the base design. See ../storage for the second tier
+and the current packing layout. Use ../manufacturing for the two-printer queue.
+
+Start with the lid if you already have the R5 case
+Open Cap/Print-the-lid.pdf. Run the check plate, then choose one pair.
+The Grid halves carry the geometry of the front artwork. The Flat
+halves take printed graphics instead. Use your self-healing mat for
+cutting. The six tabs locate the removable cap. They do not latch.
+Bond the keyed seam off the box if you want a one-piece lift.
+
+To print the shell, start with Outer-box/Read-me.txt
+The left half has a 0.4 mm logo recess. The existing standard right
+half still fits. The main box and the optional half-shell vehicle use
+different right halves. The standard right side has no mounting holes.
+
+To brand an existing set, use Buildica-labels.pdf at 100% on A4
+Reprint only the pieces you need. The new engravings are on the
+exterior, cap, decks P and S, and the two small case lids. Optional
+paint in the recesses gives contrast. Leave the tab slots, electronic
+components, cable colors, rotating parts and mating faces clear.
+
+Filament palette for the product renders
+Cream shell, B and F. Sunflower lid, C, P, links, bridge and arm.
+Tomato A, E and S. Grass D. The alternate tomato lid uses the same
+print geometry. Filament colour is a choice
+made in your slicer. The 3MFs are geometry files.
+
+Build the six removable bins and try a project
+
+1  Read Build-guide.pdf, especially the print choices on page 10.
+   Use Print/X2D/Test-interfaces.3mf before trying a full bin.
+   For a motor build, also run Test-motor.3mf.
+2  Choose a project plate OR the four numbered production plates.
+   Each project plate duplicates selected parts. A successful fit
+   sample may supply reusable guides, the link, washer or bridge.
+   In that case omit those pieces in the slicer as needed.
+3  Servo-lab prints E and F. Put E below F for the scanner, or
+   reverse them and move the servo to E for the gate. The illustrations
+   also use interchangeable lower bins B or D. Support small stacks by
+   the base. Do not run a moving project on a gravity-only stack.
+4  Rover prints A, B and C. See Print/Drive-notes.txt before fitting
+   the motor bridge. The optional half-shell car has its own folder.
+5  Small-parts/Cases-X2D.3mf adds two lift-out organizers for F.
+   Standalone builds also work without the outer shell.
+
+Print/Hardware.csv lists target hardware per build. Do not add up all
+rows unless you plan to keep every project assembled. Reuse the nuts
+and screws. Check actual lengths. The electronics CSV is unchanged
+apart from P39 through P46. M2 fixings, extra M3 hardware, power,
+connectors and sensor protection may need separate sourcing.
+
+Electronics-lab.md has five bench experiments. Radar-starter contains
+a starter Arduino-ESP32 3.x scanner sketch and its own wiring guide.
+Switch power off before assembly. No direct 5 V on ESP32 inputs.
+Sample code was not built on the actual ESP32 or tested on hardware.
+
+This folder also contains the visual catalog,
+GLB models, editable Blender scenes, STEP assemblies and source.
+Open ../storage/Find-a-part.html locally for the offline pack index.
+The guide uses 3D renders. Verify your components.
+No physical print, endurance trial or full-kit packing test was run.

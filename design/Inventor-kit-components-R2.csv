@@ -1,0 +1,50 @@
+﻿Category,Order ID,Qty per kit,Unit,Component,Specification and packing notes
+"Boards, display & controls",P01,2,piece,ESP32 development boards,"Classic ESP32, Wi-Fi and Bluetooth, USB-C, CH340C and fitted headers."
+"Boards, display & controls",P02,1,piece,0.96″ SSD1306 OLED display,"128 × 64, four-pin I²C."
+"Boards, display & controls",P13,1,piece,EC11 rotary encoder with knob,Includes push switch.
+"Boards, display & controls",P14,1,piece,Two-axis joystick with cap,Includes push switch.
+"Boards, display & controls",P12,1,piece,8-pixel WS2812 RGB LED board,Individually addressable LEDs.
+"Boards, display & controls",P33,1,piece,Active buzzer module,Low-level trigger.
+Sensors,P08,1,piece,QMI8658 accelerometer + gyroscope,Six axes. A or C revision to confirm.
+Sensors,P09,1,piece,HC-SR04 ultrasonic distance sensor,Check echo voltage before wiring to the ESP32.
+Sensors,P10,1,piece,DHT11 temperature + humidity sensor,Module with pull-up resistor.
+Sensors,P11,1,piece,Microphone / sound detector,Exact board to confirm.
+Sensors,P34,1,piece,KY-018 light sensor,Photoresistor module.
+Sensors,P35,2,piece,TCRT5000 line sensors,Infrared reflectance modules.
+Motion & mounting,P03,4,piece,SG90 positional micro servos,"9 g, nominal 180° with horns and screws."
+Motion & mounting,P24,1,set,Pan-and-tilt bracket with screws,Uses two of the four SG90 servos.
+Motion & mounting,P04,2,piece,3–6 V TT geared DC motors,Dual shaft. Check for attached leads under P37.
+Motion & mounting,P37,2,pair,Pairs of motor leads,One fitted pair per TT motor. Count once.
+Motion & mounting,P05,2,piece,65 mm rubber wheels,Fit TT motor axles.
+Motion & mounting,P06,1,piece,DRV8833 dual motor driver,For the two DC motors.
+Motion & mounting,P26,2,piece,TT motor mounting brackets,
+Motion & mounting,P25,10,piece,M3 brass standoffs,Target 10 + 6 mm.
+Motion & mounting,P38,12,piece,M3 screws,Lengths to confirm. Separate from bracket and servo hardware.
+Motion & mounting,P38,12,piece,M3 nuts,Match the M3 screws.
+Prototyping & cables,P15,2,piece,400-point solderless breadboards,
+Prototyping & cables,P16,2,piece,5 × 7 cm solderable perfboards,2.54 mm pitch.
+Prototyping & cables,P17,40,wire,Male-to-male jumpers,"One ribbon of 40 wires, target length 20 cm."
+Prototyping & cables,P17,40,wire,Male-to-female jumpers,"One ribbon of 40 wires, target length 20 cm."
+Prototyping & cables,P17,40,wire,Female-to-female jumpers,"One ribbon of 40 wires, target length 20 cm."
+Prototyping & cables,P19,2,piece,USB-A to USB-C data cables,Must support programming.
+Power & signal connections,P20,1,piece,Switched 4-AA holder with leads,Cells excluded.
+Power & signal connections,P21,1,piece,LM2596 adjustable step-down board,For experiments. Cannot maintain 5 V throughout discharge of a four-AA pack.
+Power & signal connections,P22,1,set,Protected power harness,"Planned switch, fuse, distribution terminals and wiring. Final specifications pending."
+Power & signal connections,P23,1,set,Logic-level interface set,"Planned 74AHCT125 DIP buffer, divider resistors and bypass capacitors. Exact contents pending."
+Power & signal connections,P36,4,piece,Three-pin servo breakout adapters,One per servo. Separate power with common ground. Design pending.
+Loose electronic parts,P27,20,piece,5 mm LEDs in five colors,Four of each color. Final colors to confirm.
+Loose electronic parts,P28,56,piece,"Assorted ¼ W, 1% resistors",Through-hole. Values pending. Four spares from each 60-piece allocation stay in stock.
+Loose electronic parts,P29,30,piece,Assorted ceramic capacitors,Through-hole. Values pending.
+Loose electronic parts,P30,10,piece,Momentary pushbuttons,"6 × 6 × 5 mm, four-pin tactile switches."
+Loose electronic parts,P31,2,piece,Logic-level MOSFETs,Verify operation at 3.3 V gate drive.
+Loose electronic parts,P31,4,piece,NPN transistors,Part number pending.
+Loose electronic parts,P31,6,piece,Rectifier diodes,Part number pending.
+Loose electronic parts,P31,4,piece,Electrolytic capacitors,Values and voltage ratings pending.
+Additional electronics,P39,2,piece,10 kΩ potentiometers,"Linear taper assumed. Representative 16 mm body, M7 bushing, 6 mm shaft and panel nut."
+Additional electronics,P40,2,piece,PNP transistors,"Illustrative TO-92 package. Confirm part number, pinout and ratings."
+Additional electronics,P41,4,piece,1N4148 signal diodes,Through-hole glass package assumed. Banded end is the cathode.
+Additional electronics,P42,2,piece,NE555 timer ICs,Assumed through-hole DIP-8. Use data sheet supply limits.
+Additional electronics,P43,1,piece,LM358 dual operational amplifier,One dual op-amp IC. Assumed through-hole DIP-8.
+Additional electronics,P44,1,piece,74HC595 shift register,8-bit serial-in parallel-out register. Assumed DIP-16.
+Additional electronics,P45,2,piece,Slide switches,Representative miniature SPDT with mounting ears. Confirm rating and cutout.
+Additional electronics,P46,2,strip,Pin header strips,"Assumed straight 1 × 40 male strips, 2.54 mm pitch. Confirm length, gender and pitch."

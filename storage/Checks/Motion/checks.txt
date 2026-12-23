@@ -1,0 +1,23 @@
+Bin C   bounding solids in bin-local coordinates, mm
+P04 -1           X -23.50.. 43.50   Y -32.30..  8.70   Z   2.00.. 25.00
+P37 -1           X -28.00.. 28.00   Y -31.45.. -0.95   Z  12.00.. 34.20
+P26 -1           X -60.50..-47.50   Y -19.00.. 19.00   Z   2.00.. 25.00
+P04 1            X -43.50.. 23.50   Y  -8.70.. 32.30   Z   2.00.. 25.00
+P37 1            X -28.00.. 28.00   Y   0.95.. 31.45   Z  12.00.. 34.20
+P26 1            X  47.50.. 60.50   Y -19.00.. 19.00   Z   2.00.. 25.00
+No volumetric overlap with other envelopes or bin walls. Bin insertion sampled at +1, +18, +35.8 mm.
+
+Bin D   bounding solids in bin-local coordinates, mm
+P05 -1           X -66.15.. -0.85   Y -32.65.. 32.65   Z   2.00.. 28.20
+P05 1            X   0.85.. 66.15   Y -32.65.. 32.65   Z   2.00.. 28.20
+P03 hardware     X -58.00.. 58.00   Y -30.00.. 30.00   Z  28.50.. 34.50
+No volumetric overlap with other envelopes or bin walls. Bin insertion sampled at +1, +18, +35.8 mm.
+
+Bin E   bounding solids in bin-local coordinates, mm
+P24              X -67.50..  2.50   Y -22.00.. 22.00   Z   2.00.. 34.00
+P03 1            X   3.50.. 59.00   Y -30.50..-16.00   Z   2.00.. 35.00
+P03 2            X   3.50.. 59.00   Y -15.00.. -0.50   Z   2.00.. 35.00
+P03 3            X   3.50.. 59.00   Y   0.50.. 15.00   Z   2.00.. 35.00
+P03 4            X   3.50.. 59.00   Y  16.00.. 30.50   Z   2.00.. 35.00
+No volumetric overlap with other envelopes or bin walls. Bin insertion sampled at +1, +18, +35.8 mm.
+

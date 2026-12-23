@@ -1,0 +1,7 @@
+Face clearance P 4.909 mm
+Face clearance S 2.55 mm
+Stack 9 parts OK
+P 18.46 18458.802 16652
+S 15.65 15646.527 12944
+Updated and verified 04-Panels-and-head.3mf 4 objects
+Updated and verified Project-first-Servo-lab.3mf 15 objects

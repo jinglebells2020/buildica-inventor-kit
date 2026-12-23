@@ -1,0 +1,8 @@
+P28 radial clearance in the example stagger, minimum 0.27 mm.
+16 packet envelopes checked in bin F. Pocket contents stay 1 mm or more below each case lid.
+Pockets S6 and S7 remain available.
+The cases are centred. Top of the ceramic packet is 37 mm from the bottom of F, or 40 mm from the outside bottom of the standard tray.
+Checked the imported STEP for F, two cases, two lids and all listed packet envelopes. No intersecting volumes.
+Kit quantities checked against Components/Manifest.csv. P38a includes one mounted P38b each. P23 is one DIP, two discs and two resistors.
+Design allowances only. No physical trial or tolerance test. See F-guide.txt for assumptions.
+All CSV coordinates in mm relative to the centre of the underside of F. Add 3 mm to Z for the position in the standard shell.

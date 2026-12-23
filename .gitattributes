@@ -1,0 +1,16 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.csv -text
+*.step binary
+*.stl binary
+*.glb binary
+*.blend binary
+*.FCStd binary
+*.3mf binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.html -diff -text

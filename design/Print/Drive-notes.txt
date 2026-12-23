@@ -1,0 +1,28 @@
+BUILDICA  /  DRIVE CASSETTE
+All dimensions in millimetres. The cassette is the tail of the car. Leave the two open terminal notches facing backwards and the accessible switch facing up.
+
+WHAT HOLDS IT TOGETHER
+One printed bridge captures both P04 motors and the switched P20 battery holder. Its ends sit inside the side walls. One P38 M3 × 10 machine screw and one standard M3 hex nut lock the bridge in position. The drive requires no glue, cable ties or P26 brackets. Chassis joining hardware is separate. No upper tray should bear on a loaded drive module.
+
+CHECK YOUR PARTS FIRST
+• P04 motor envelope is 22 wide and 66 long, including the two terminal tabs. Each shaft reaches 20 from the centreline. The gearbox has a 22 diameter nose and a 20.8 high flat section. The can diameter at the support is approximately 16.4. Actual TT cases, end bells, lugs and attached wires vary. The tray's inner length is 66.5. Confirm the motor sits level and that the leads are clear.
+• P05 wheels are 65 diameter and 26 wide. Check that your hub matches your TT shaft profile. Allow 1 gap from the side wall and at least 5.5 shaft engagement. Check wheel retention under a gentle pull. Never force an incompatible hub.
+• P20 is up to 64 × 60 × 19. The switch and lead exit must both remain clear. P38 uses a 5.5 across-flats, 2.4 thick M3 nut. Confirm the screw length measured from under its head. Longer screws may bottom out.
+• Print the right-hand test bay and the full bridge first. Fit the right motor, nut, screw and wheel on this sample. The bridge extends beyond the sample on its open side. Verify that the shaft spins freely and that the motor stays seated when turned by hand. Reuse the bridge on the complete tray.
+
+ASSEMBLY
+1. With power disconnected and cells removed, slide the nut flat from the rear into the pocket in the tall post. Align its opening with the hole on top. Keep the tray level. A loose nut can still escape until fastened.
+2. Lower each motor vertically with its axle in the round-bottom slot and the metal can facing backwards. Route the fitted wires up through the rear reliefs. Avoid bending terminal tabs. Confirm both pads touch the motor.
+3. Seat the battery holder on its three runners. Orient the switch toward the left rear and the cable exit toward the left front. Keep wires clear of the path through the side windows.
+4. Slide the bridge through the right side window, long plain end first. Push until the other end enters the opposite window and the single hole aligns over the post. Start the M3 × 10 screw from above. Turn gently by hand until the head seats. The bridge is a stop, so further tightening will not remove motor play. For a thinner battery lid, fit a thin removable pad under the bar away from the switch.
+5. Support the opposite end of each axle and fit the wheels. Check 1 clearance to each side wall and free rotation before installing cells. Check both motor and supply leads again. The car must roll freely without cable or wheel contact.
+6. To release, isolate power, remove the right wheel, take out the single screw and slide the bar out to the right. Recover the loose nut before tipping the tray.
+
+CAD REFERENCE
+Local datum is the underside centre. Positive Y points back, positive X to the right. Open face up.
+Motor axles at X ±57.5, Y −21.95, Z 13. Cans toward +Y.
+Wheel centres at X ±85, Y −21.95, Z 13. Track 170 and overall width 196. Nominal ground Z −19.5.
+P20 bottom centred at X 0, Y 0, Z 4.4 with the supplied model turned 180° about Z.
+Bridge 140 × 11 × 3.2. Bottom centre at X 0, Y −6, Z 23.8. One Ø3.5 through-hole at X 41.
+Screw axis X 41, Y −6, tip Z 17, under-head Z 27. Nut centre Z 19.6, flats normal to X.
+The side windows are 11.8 × 4.0. The bar has 0.4 clearance to each nominal motor top and to a 19 high rectangular battery. The 1 wheel-to-wall gap and 2 wheel-to-bridge gap are nominal. Check the real fit, axial play and hub offsets before running.

@@ -1,0 +1,10 @@
+Half volume cc 133.96 dimensions (152.0, 228.6, 30.8)
+Rim volume cc 3.91 dimensions (32.0, 20.0, 30.8)
+Peg volume cc 1.81 dimensions (32.0, 12.0, 14.8)
+Gauge volume cc 0.78 dimensions (28.0, 16.0, 2.0)
+Verified plate 00-Tab-check
+Verified plate 01-Half-print-twice
+Centre gap 0.7999999999999862
+L R5 → tier → cap verified seated and lifted. Bin post headroom 2.200000000000003
+R R5 → tier → cap verified seated and lifted. Bin post headroom 2.200000000000003
+PASS

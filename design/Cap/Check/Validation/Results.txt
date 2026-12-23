@@ -1,0 +1,27 @@
+Buildica   /   Cap fit check
+All dimensions are in mm. These checks use the exported geometry.
+
+• Flat and grid versions share a 304.8 × 228.6 outline with R5 corners.
+  Both are 2.0 thick. The engraved grid leaves a 1.6 floor.
+• The two 160.27 × 228.6 halves have five alternating keys and a 0.26
+  minimum seam gap. They meet without overlap in the intended positions.
+• Each of the six 10.6 × 3.6 slots aligns with the actual R5 tray model.
+  The 10 × 3 tabs have 0.30 clearance per side. The cap sits on the rim
+  at Z43. Its top is at Z45 and the bevelled tips reach Z45.8.
+• The six empty bins in Print/STEP/Storage.step reach Z40.8 at most.
+  This leaves 2.2 under the cap. Check the height of packed items separately.
+• The four X2D half plates each hold one solid. They clear the edge of the
+  256 mm square main-nozzle area by at least 13.7 before adding any brim.
+  The test plate contains three separate pieces. All five 3MF layouts
+  match their corresponding STL geometry. Whole models need a larger bed.
+• All nine STL meshes are closed, consistently oriented single solids.
+  Every 0.20 mm layer sample has closed contours. See Layers.csv.
+
+This is a digital check. Print the joint and slot samples to check friction,
+warpage and printer tolerances before the full cap. The flat seam allows
+vertical assembly and separation. Support both halves when lifting them.
+
+To repeat, run python validate.py from this directory in the complete kit.
+The script reads the actual STL, 3MF, shell source and storage STEP files.
+Dependencies include Python 3.12, CadQuery 2.7, NumPy, SciPy, VTK,
+Shapely 2 and manifold3d 4. CAD/Source/sections.py provides the STL checks.

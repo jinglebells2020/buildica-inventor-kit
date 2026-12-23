@@ -1,0 +1,36 @@
+Half-shell R2   /   Digital fit report
+
+Reference motor and wheel geometry
+The gearbox measures 20.7 wide × 20.8 high with a 22 diameter gear nose.
+The can projects 8.2 above and below the shaft plane. The pads step up
+2.2 from the gearbox seats. Check vents, bosses and wire exits against
+the physical motors. TT motor variants may need a revised saddle.
+
+Shaft extension from motor centre plane                 20.0
+Wheel width including hub                              26.0
+Wheel centre offset from motor centre plane            26.5
+Nominal shaft engagement in wheel hub                   6.5
+Distance between wheel centres                        188.4
+Ground to underside of base                            48.1
+Ground to bottom of M3 button head                     14.7
+Minimum wheel to side of base clearance                 5.0
+Minimum wheel to printed cheek clearance                1.1
+Minimum shaft clearance to printed saddle or bar        7.79
+Nominal gap between opposed screw posts                 0.8
+Nominal M3 × 30 tip clearance below tray                1.2
+
+Checks passed in the generated files
+• Six original Ø3.5 holes match all saddle and skid mounting positions.
+• The STEP reimports as six printed solids. No interference in nominal
+  assembled positions with modelled screws, nuts, TT bodies or wheels.
+• Each motor clears its saddle as it is removed, checked at four points
+  in the first 14 mm of travel with the wheel and clamp bar detached.
+• Three 3MF layouts round-trip with all placements, positive bed margins
+  on the 256 mm X2D main area, and manifold oriented meshes.
+• Six rover and nine storage-clip STL files pass topology and horizontal
+  section checks sampled at 0.20 mm increments.
+
+These checks describe CAD fit. No physical run, endurance, heat, impact
+or load tests have been performed. Nominal clearance may shrink with
+warpage, print tolerance, wheel wobble or a different motor casting.
+Test retainers and electrical isolation before use.

@@ -1,0 +1,42 @@
+﻿Zone,Model,X centre,Y centre,Z base,Width,Depth,Height,Rotation,Note
+A,P20,-71.5,71.25,7.4,64,60,19,180,Switch at left. Keep both tips insulated.
+A,P02,-63.5,75.25,26.5,33,33,14,,Covered screen up in padded sleeve. Keep switch and leads clear.
+A,P13,-129.0,71.25,7.8,21,37,31,90,Upright
+A,P39,-14.0,57.75,7.8,19,25,28,,Shaft upright
+A,P39,-14.0,84.75,7.8,19,25,28,,Shaft upright
+B,P16,-88.0,0,5,73,53,2,,
+B,P15,-88.0,0,9.0,85,57,9.25,,
+B,P01,-88.0,-15.0,27.5,57,29.5,14.0,,Individually shield fitted pins
+B,P16,-88.0,0,7,73,53,2,,
+B,P15,-88.0,0,18.25,85,57,9.25,,
+B,P01,-88.0,15.0,27.5,57,29.5,14.0,,Individually shield fitted pins
+B,P14,-28.5,-11,5,30,43,33,90,Stick upright
+B,P06,-28.5,21.8,5,30,22,14,,
+UL back,Jumpers,-74.1,53.5,45.2,126,104,23,,"P17a + b + c, 40 wires each. One U. Guard at left."
+UL front,P19,-119,-55.6,45.2,50.6,96,20,90,One coiled USB lead
+UL front,P19,-67,-55.6,45.2,50.6,96,20,90,One coiled USB lead
+UL front,P22,-22.4,-54,45.2,36,74,22,90,"Disconnected switch, fuse and leads"
+UR front,P09,30,-89.5,45.2,50,31,17,,
+UR front,P21,81,-89,45.2,49,28,16,,
+UR front,P33,125,-89,45.2,35,21,16,,
+UR front,P11,14.7,-26.8,45.2,20,48,15,,
+UR front,P10,35.7,-27,45.2,20,39,11,,
+UR front,P35,55.7,-27,45.2,18,45,12,,
+UR front,P35,74.7,-27,45.2,18,45,12,,
+UR front,P08,104,-40,45.2,30,21,7,90,
+UR front,P34,104,-17,45.2,30,20,10,90,
+UR front,P12,136.4,-32,45.2,14.8,56,7,90,
+UR front,P36,20,-62.9,45.2,30,18.4,13,,
+UR front,P36,51,-62.9,45.2,30,18.4,13,,
+UR front,P36,82,-62.9,45.2,30,18.4,13,,
+UR front,P36,113,-62.9,45.2,30,18.4,13,,
+UR back,M,73.5,9.3,45.2,140,11,3.2,,
+UR back,U,73.5,9.3,48.4,82,9,2,,
+UR back,T,42,34.5,45.2,74,34,22,X90,
+UR back,R,36,59.5,45.2,60.4,10,11.4,Z90X180,
+UR back,R,36,72,45.2,60.4,10,11.4,Z90X180,
+UR back,H,24,90,45.2,36,14,19.5,X180,
+UR back,G,51,89,45.2,13.2,8.4,22,,
+UR back,G,68,89,45.2,13.2,8.4,22,,
+UR back,P27,112.5,53,45.2,63,72,8,,"Two rows of ten, lead length included"
+UR back,Links,111,98,45.2,54,14,11,,"4 L and 4 W, separated in packet"

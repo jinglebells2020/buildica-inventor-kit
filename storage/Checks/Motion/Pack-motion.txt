@@ -1,0 +1,38 @@
+Buildica   /   Motion parts in C, D and E
+
+Orient the kit with the Buildica logo facing you. All measurements are in mm.
+These packing targets use the Inventor reference models and assumed flexible
+leads. Confirm supplier variants against a physical sample before ordering.
+
+C   Front left, yellow
+Set one P26 bracket upright against each short wall. Put the two P04 motors
+lengthwise in opposite directions. The rear motor has its gearbox on the left.
+Offset the motor bodies so each long output axle lies beyond the other motor's
+rear terminals. Leave fitted P37 leads attached. Route them up over the metal
+cans, insulate their ends separately and loop them low over the pair. Allow the
+wires to bend gently, away from the solder joints. The model has a 66 × 22 × 22
+body, 40 mm across the shafts, and about 135 to 141 mm per motor lead. The
+axle slot in bin A is for the running car. When packed, its outboard axle tips
+would catch on the box walls.
+
+D   Front right, green
+Lay both P05 wheels flat and side by side. Test this fit first. The model
+allows 65.3 across the tread and 26.2 across the hub, with 0.6 to each long
+wall. Store the four sets of loose P03 horns and screws together in a flat
+closed packet above the wheels. Keep the packet within 116 × 60 × 6. Lay
+out four rows with each long and short arm side by side, screws on their
+sides, so raised horn bosses do not stack. Check for bulk at the bag closure.
+
+E   Middle right, red
+Put the disassembled P24 bracket and its screws at the left within 70 × 44 × 32.
+Stand the four P03 servo bodies upright, splines up and ears parallel to the
+long wall. Coil the leads on the right. The drawing uses 228 mm of flexible
+lead plus a 12 mm connector on each servo, with roughly two and a half turns
+and a nominal 1.08 mm insulated diameter per conductor. Allow each body and
+its lead 55.5 × 14.5 × 33. Check for stiff strain relief, bulky connectors and
+longer cables. Before closing the kit, verify that nothing springs up past
+the rim. Avoid pinching cable insulation or loading a shaft.
+
+check.py compares the stated solid envelopes with the original STEP bins
+and with each other. This checks occupied space. It does not test winding
+stiffness, supplier variation, bag bulge or actual printer tolerances.

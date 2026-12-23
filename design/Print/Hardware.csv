@@ -1,0 +1,9 @@
+Build,M3 x 8,M3 x 10,M3 x 14,M3 x 16,M3 x 12,M3 x 30,M3 nuts,M2 x 6,M2 x 8,M2 nuts,Other and assumptions
+Three-bin rover,8,1,2,4,0,0,15,0,0,0,Includes skid and rails and sensor guides
+Short rolling chassis with sonar,4,1,2,0,0,0,7,0,0,0,Separate controller mounting to confirm
+Two-bin scanner,4,4,2,0,0,0,10,0,2,2,Stock double horn and centre screw plus two compatible short screws for T
+Two-bin gate,4,0,0,0,0,0,4,0,2,2,Stock double horn and centre screw plus two compatible short screws for U
+Four-servo deck on one bin,0,4,0,0,0,0,4,0,8,8,Four matching short horns with centre screws
+Console on one bin,0,4,0,0,0,0,4,4,0,4,Two potentiometer nuts and washers plus prepared leads and LED retention
+Alternate half-shell rover,0,0,0,0,6,4,10,0,0,0,See Half-tray Read-me for clamp and skid hardware
+Two small parts cases,0,0,0,0,0,0,0,0,0,0,Sliding lids and optional antistatic packaging

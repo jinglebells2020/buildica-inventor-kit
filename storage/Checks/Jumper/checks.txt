@@ -1,0 +1,14 @@
+Ribbon P17a wire 1 starts [-84.62878573 -49.53        -3.25      ] length 200.00000000000003
+Ribbon P17a wire 20 starts [-88.8455929  -1.27       -3.25     ] length 200.00000000000003
+Ribbon P17b wire 1 starts [-82.26927443 -49.53        -5.96      ] length 200.0
+Ribbon P17b wire 20 starts [-86.49440542  -1.27        -5.96      ] length 200.0
+Ribbon P17c wire 1 starts [-79.88253347 -49.53        -8.67      ] length 199.99999999999997
+Ribbon P17c wire 20 starts [-84.11297047  -1.27        -8.67      ] length 199.99999999999997
+Back of last connector at -79.88253346776614 mm, furthest tip at -107.19559290072263 mm
+Minimum sampled centreline spacing across 7,140 lead pairs 1.5130072480361785
+Lower bound on centreline spacing 1.4330072480361784 mm
+Target nominal insulation diameter 1.35 mm
+Innermost centreline bend radius 7.00 mm. Outer 10.10 mm. Pitch 1.55 mm.
+Housings have 0.09 mm lateral gaps at 2.54 mm pitch. Minimum row gap > 0.15 mm at 2.71 pitch.
+Protection card clears pins axially by 4.004407099277373 mm and laterally by 0.445 mm per side.
+Lead assumptions passed for nominal paths. Does not model stiffness or wire-to-wire bonding.

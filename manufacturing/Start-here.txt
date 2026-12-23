@@ -1,0 +1,108 @@
+BUILDICA   /   TWO-PRINTER PLAN   /   ONE INVENTOR KIT
+
+Right half of the bottom box already printed. That is the only production
+piece subtracted. Keep both grid cap halves and both copies of the upper
+tray. This queue covers 33 remaining pieces including the two sliding cases.
+Use this queue in place of the old production plates. The alternate half-car,
+fit coupons for the original kit and project duplicates are outside the count.
+
+Open Print-planner.html locally to set a start time, allow time between
+plates and mark jobs done. The planner has the same projects as the folders.
+Do not print both copies. It works offline. The planned times are fixed by
+your start and gap choices. Checkmarks do not change the timing.
+
+P1S    Standard 0.4 mm   /   external spool
+P1     Cream       Left base. Confirm it seats with the existing right half.
+P2     Cream       B controller and F supply bins.
+       Unload cream. Load tomato red.
+P3     Tomato      A drive, E side servo and S servo panel.
+P4     Tomato      One upper tray, long organizer and one sliding lid.
+
+X2D    Standard 0.4 mm   /   left, main direct-drive tool
+00     Optional    Fit and removal test. Use the actual roll that stuck.
+X1     Grass       D mounting grid bin for wheels.
+X2     Ink         Two G guides, two R rails, H skid and four W washers.
+X3     Sunflower   Left grid lid, P control panel, T head and U pointer.
+X4     Sunflower   Right grid lid, C sonar bin and four L links.
+X5     Sunflower   Other upper tray, small organizer, lid and M drive bridge.
+
+Use the AMS 2 Pro with green in 1, dark in 2, yellow in 3 and slot 4 spare
+for the test spool if useful. These are suggested slots. Confirm the mapping
+for the plate you send. Slot 4 can be empty. All production jobs have one
+filament each. The test defaults to yellow for preview. Override to match
+the actual roll. There are no in-print changes. Change build plates manually
+or allow time to cool and clear each one. Do not start over an occupied bed.
+Pick dark paint or a paint marker for the recessed grid and logos if desired.
+
+SETUP
+Open each 3MF as a project. Confirm machine, material, nozzle, plate and color.
+These are unsliced Bambu Studio projects. No ready-to-run toolpaths. Select
+your installed profiles and slice and preview locally. If your Studio version
+cannot open one, Geometry-only/ holds matching placements for import into
+your own machine preset. Load the parts together, maintain their XY positions
+and keep by-layer mode. Do not auto arrange. The upper tier halves are the
+same geometry. Rotate one in the box after printing.
+
+Bambu PLA Matte on gold Textured PEI was used as a reference on both printers.
+The user specified the material type and X2D plate. Match your own brand and
+P1S plate if different. Standard 0.4 mm nozzles, 0.20 mm layer including first,
+four walls, four top and bottom layers, 15% infill, no supports or brim.
+Keep 100% scale. Check first layer and travel, clips, purge lines and any
+calibration paths on your actual printer. The X2D projects use the main nozzle.
+The fit of the previously printed half, panel connectors and assembled kit
+still needs a physical trial. Never use the printed lid for blade work.
+
+ESTIMATES
+P1S     12 h 37 min     667 g     Cream 305 g, tomato 362 g
+X2D     12 h 40 min     586 g     Green 66 g, ink 19 g, yellow 501 g
+Total   25 h 16 min   1,253 g     Slicer estimates, rounded independently
+Test    16 min extra    8.4 g     Optional X2D corner
+The maximum of the two production streams is about 12 h 40 min. Starting
+both machines together with the test first on X2D and 15 minutes between
+jobs gives about 14 h 10 min through the last print. Allow final cooling.
+Leave extra filament for loading, calibration and possible retries.
+
+IF THE BASE IS HARD TO REMOVE
+Use a clean, correctly seated plate. Confirm Textured PEI and the correct
+PLA Matte profile. Inspect for material on the nozzle and use the printer's
+normal leveling and calibration procedure. Keep hands clear of heated parts.
+For Bambu PLA Matte, both standard X2D tools default to 220°C and 55°C on
+Textured PEI in the profiles used. Use your own spool maker's settings.
+The small test is a 58 × 38 mm section of the real right base with walls cut
+to 9 mm tall. It uses less than 9 g. It cannot reproduce all of the holding
+force and warp risk across a 228.6 mm plate.
+
+Let the plate cool fully to room temperature before removal. Take out the
+flexible sheet and gently bend the sheet away from the part from multiple
+edges. Do not lever with a blade or force the thin lid. Do not add extra
+adhesive to solve over-adhesion. If the cooled part still grips too much,
+and your filament permits, repeat the sample with only the Textured PEI
+bed temperature changed to 50°C for initial and other layers. Revert if
+edges lift. Inspect for very compressed first-layer lines or ridges and
+check the seating and calibration of the main nozzle if the issue persists.
+Do not copy flow calibration between nozzles or change Z offset by guesswork.
+
+With identical right-half geometry and settings the main nozzle estimated
+2 h 44 min and the right Bowden tool 4 h 27 min. The right profile limits
+outer walls to 50 versus 200 mm/s, and default acceleration to 1,000 versus
+10,000 mm/s². Both start at a nominal 50 mm/s first-layer wall speed. Main
+flow ratio 1.006 and secondary 0.98 are reference profile values. The exact
+cause of the adhesion difference cannot be identified remotely.
+
+VERIFICATION
+Bambu Studio 02.09.02.65 CLI, Bambu Lab stock Standard and Matte profiles
+with the assembly settings above. All ten project files reopened and sliced
+in the CLI. Checked counts, triangles, position, machine, layer settings,
+temperature, 256 mm edges, P1S front-left exclusion and zero material changes.
+The X2D time parser logged warnings for stock end-of-job unload commands.
+All slice results returned success. Real unload, heating, calibration, cool
+down and handling times can vary. No physical print was performed or sent.
+
+Bambu Lab X2D manual, section 2.4
+https://csm.bblcdn.com/hub/7c58718aaa2e40edab56efb87419a96a.pdf#page=26
+Bambu Textured PEI plate care
+https://bambu-lab-global.myshopify.com/products/bambu-textured-pei-plate
+X2D direct-drive and auxiliary extrusion
+https://blog.bambulab.com/two-extruders-one-purpose-what-is-x2d-direct-drive-extrusion-and-auxiliary-extrusion/
+Official Bambu Studio machine, process and filament presets
+https://github.com/bambulab/BambuStudio/tree/master/resources/profiles/BBL

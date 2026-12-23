@@ -1,0 +1,78 @@
+R5 vs storage overlap 0.00000 mm3
+Lift 1 Min gap 0.8
+Lift 12 Min gap 0.8
+Lift 32 Min gap 0.8
+P15 breadboard edge rails overlap 0.00000 mm3
+P20 holder overlap 0.00000 mm3
+M3 bridge shaft overlap 0.00000 mm3
+TT shaft overlap 0.00000 mm3
+TT nose overlap 0.00000 mm3
+TT housing overlap 0.00000 mm3
+TT can overlap 0.00000 mm3
+Tire overlap 0.00000 mm3
+C-B joint overlap 0.00000 mm3
+C-B joint overlap 0.00000 mm3
+B-A joint overlap 0.00000 mm3
+Side link overlap 0.00000 mm3
+Side link overlap 0.00000 mm3
+Deck bolt overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+Deck bolt overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+TT shaft overlap 0.00000 mm3
+TT nose overlap 0.00000 mm3
+TT housing overlap 0.00000 mm3
+TT can overlap 0.00000 mm3
+Tire overlap 0.00000 mm3
+C-B joint overlap 0.00000 mm3
+C-B joint overlap 0.00000 mm3
+B-A joint overlap 0.00000 mm3
+Side link overlap 0.00000 mm3
+Side link overlap 0.00000 mm3
+Deck bolt overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+Deck bolt overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+M3 nut insertion overlap 0.00000 mm3
+HC-SR04 PCB overlap 0.00000 mm3
+Transducer overlap 0.00000 mm3
+Guide axis overlap 0.00000 mm3
+Transducer overlap 0.00000 mm3
+Guide axis overlap 0.00000 mm3
+HC-SR04 PCB overlap 0.00000 mm3
+Transducer overlap 0.00000 mm3
+Guide axis overlap 0.00000 mm3
+Transducer overlap 0.00000 mm3
+Guide axis overlap 0.00000 mm3
+SG90 body overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 body overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 body overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 body overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 body overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+SG90 ear bolt overlap 0.00000 mm3
+Side servo body overlap 0.00000 mm3
+Control shaft overlap 0.00000 mm3
+SPDT travel overlap 0.00000 mm3
+SPDT ears overlap 0.00000 mm3
+SPDT ears overlap 0.00000 mm3
+Control shaft overlap 0.00000 mm3
+SPDT travel overlap 0.00000 mm3
+SPDT ears overlap 0.00000 mm3
+SPDT ears overlap 0.00000 mm3
+PASS • representative component envelopes and selected fastener paths. No real-world testing.

@@ -1,0 +1,5 @@
+F -71.0 71.0 -35.25 35.25 0.0 37.8
+Face clearance Lid 9.502 mm
+2 header envelopes 101.6 x 12 x 3 pass
+Two complete cases fit F, vertical insertion and lid travel checked
+Plate passed design/Small-parts/Cases-X2D.3mf 4 parts

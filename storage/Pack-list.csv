@@ -1,0 +1,50 @@
+﻿Location,Model,Order ID,Contents,Unit,Required,Allocated
+A,P02,P02,0.96″ SSD1306 OLED display,piece,1,1
+A,P13,P13,EC11 rotary encoder with knob,piece,1,1
+A,P20,P20,Switched 4-AA holder with leads,piece,1,1
+A,P39,P39,10 kΩ potentiometers,piece,2,2
+B,P01,P01,ESP32 development boards,piece,2,2
+B,P06,P06,DRV8833 dual motor driver,piece,1,1
+B,P14,P14,Two-axis joystick with cap,piece,1,1
+B,P15,P15,400-point solderless breadboards,piece,2,2
+B,P16,P16,5 × 7 cm solderable perfboards,piece,2,2
+C,P04,P04,3–6 V TT geared DC motors,piece,2,2
+C,P26,P26,TT motor mounting brackets,piece,2,2
+C,P37,P37,Pairs of motor leads,pair,2,2
+D,P05,P05,65 mm rubber wheels,piece,2,2
+E,P24,P24,Pan-and-tilt bracket with screws,set,1,1
+E + D (horns),P03,P03,SG90 positional micro servos,piece,4,4
+F,P23,P23,Logic-level interface set,set,1,1
+F,P25,P25,M3 brass standoffs,piece,10,10
+F,P28,P28,"Assorted ¼ W, 1% resistors",piece,56,56
+F,P29,P29,Assorted ceramic capacitors,piece,30,30
+F,P30,P30,Momentary pushbuttons,piece,10,10
+F,P31a,P31,Logic-level MOSFETs,piece,2,2
+F,P31b,P31,NPN transistors,piece,4,4
+F,P31c,P31,Rectifier diodes,piece,6,6
+F,P31d,P31,Electrolytic capacitors,piece,4,4
+F,P38a,P38,M3 screws,piece,12,12
+F,P38b,P38,M3 nuts,piece,12,12
+F,P40,P40,PNP transistors,piece,2,2
+F,P41,P41,1N4148 signal diodes,piece,4,4
+F,P42,P42,NE555 timer ICs,piece,2,2
+F,P43,P43,LM358 dual operational amplifier,piece,1,1
+F,P44,P44,74HC595 shift register,piece,1,1
+F,P45,P45,Slide switches,piece,2,2
+F,P46,P46,Pin header strips,strip,2,2
+UL back,P17a,P17,Male-to-male jumpers,wire,40,40
+UL back,P17b,P17,Male-to-female jumpers,wire,40,40
+UL back,P17c,P17,Female-to-female jumpers,wire,40,40
+UL front,P19,P19,USB-A to USB-C data cables,piece,2,2
+UL front,P22,P22,Protected power harness,set,1,1
+UR back,P27,P27,5 mm LEDs in five colors,piece,20,20
+UR front,P08,P08,QMI8658 accelerometer + gyroscope,piece,1,1
+UR front,P09,P09,HC-SR04 ultrasonic distance sensor,piece,1,1
+UR front,P10,P10,DHT11 temperature + humidity sensor,piece,1,1
+UR front,P11,P11,Microphone / sound detector,piece,1,1
+UR front,P12,P12,8-pixel WS2812 RGB LED board,piece,1,1
+UR front,P21,P21,LM2596 adjustable step-down board,piece,1,1
+UR front,P33,P33,Active buzzer module,piece,1,1
+UR front,P34,P34,KY-018 light sensor,piece,1,1
+UR front,P35,P35,TCRT5000 line sensors,piece,2,2
+UR front,P36,P36,Three-pin servo breakout adapters,piece,4,4
