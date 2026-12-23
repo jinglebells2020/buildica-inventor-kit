@@ -14,7 +14,7 @@ The kit has a one-piece base, six removable project bins, two covered organizers
 
 **Fusion, SolidWorks, Onshape and other STEP readers** — Import [Buildica-Full.step](assemblies/Buildica-Full.step) in millimetres. Hide the cover in the assembly tree. For a lighter file, start with [Buildica.step](assemblies/Buildica.step) and add [Contents.step](assemblies/Contents.step) at the same origin when needed.
 
-**Blender** — Start with [All-components.blend](design/Studio/All-components.blend) or import the [exploded product GLB](storage/Views/Stack.glb). The image shows the branded print prototype. The CAD master uses an unsplit base and a smooth, unsplit mat.
+**Blender** — Open an [individual, unjoined component scene](components/blender) for access to its smaller parts. For a visual overview start with [All-components.blend](design/Studio/All-components.blend) or import the [exploded product GLB](storage/Views/Stack.glb). The image shows the branded print prototype. The CAD master uses an unsplit base and a smooth, unsplit mat.
 
 <br clear="right">
 
@@ -23,7 +23,7 @@ The kit has a one-piece base, six removable project bins, two covered organizers
 | I want to… | Open |
 |---|---|
 | Change a part dimension | [CadQuery sources and rebuild instructions](docs/engineering.md) |
-| Select one of the 49 component models | [Illustrated catalog](components/README.md) · [STEP folder](components/step) · [Dimension index](components/index.csv) |
+| Select one of the 49 component models | [Illustrated catalog](components/README.md) · [STEP](components/step) · [FreeCAD](components/freecad) · [Blender](components/blender) · [Dimension index](components/index.csv) |
 | Place components in a new assembly | [FreeCAD library](assemblies/Components.FCStd) · [STEP library](assemblies/Components.step) |
 | Inspect the complete pack | [Packing guide](storage/Packing-guide.pdf) · [Inventory](storage/Pack-list.csv) · [All positions](assemblies/Placements.csv) |
 | Modify the shell | [One-piece base](assemblies/Base-One-Piece.step) · [Two print halves](design/Outer-box/Buildica-R5.step) |

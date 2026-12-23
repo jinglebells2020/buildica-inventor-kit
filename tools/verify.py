@@ -92,6 +92,14 @@ def check():
             for m in mats:
                 data=z.read(m.get("file"))
                 assert len(data)==4+36*struct.unpack("<I",data[:4])[0]
+    for r in items:
+        k=r["Model"]
+        assert (COM/"blender"/(k+".blend")).stat().st_size>1000
+        with zipfile.ZipFile(COM/"freecad"/(k+".FCStd")) as z:
+            assert z.testzip() is None
+            root=ET.fromstring(z.read("Document.xml"))
+            defs=root.findall("./Objects/Object[@type='Part::Feature']")
+            assert len(defs)==int(r["Solids"]),k
     print("GLB, 3MF and native CAD file checks passed.",flush=True)
     for doc in [ROOT/"README.md",COM/"README.md",*list((ROOT/"docs").glob("*.md"))]:
         text=doc.read_text()

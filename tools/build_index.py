@@ -28,7 +28,7 @@ def main():
     bill={r["Model file"]:r for r in csv_rows(ROOT/"design/Components/Manifest.csv")}
     out=["# Component library", "",
          "Open the [FreeCAD library](../assemblies/Components.FCStd) or the [STEP library](../assemblies/Components.step) for one example per row. Open [Browse.html](Browse.html) from a local checkout to search by pocket, model or part name.",
-         "", "Each STEP file represents one mechanical reference in millimetres. Quantities apply to the whole kit. A GLB may show several examples or a colour assortment. [index.csv](index.csv) lists envelopes and modeling assumptions. [Placements.csv](../assemblies/Placements.csv) lists actual kit positions.",
+         "", "Each STEP file represents one mechanical reference in millimetres. Each [individual FreeCAD file](freecad) lets you move constituent solids separately. The [individual Blender scenes](blender) retain editable details inside a parent collection. Quantities apply to the whole kit. A GLB may show several examples or a colour assortment. [index.csv](index.csv) lists envelopes and modeling assumptions. [Placements.csv](../assemblies/Placements.csv) lists actual kit positions.",
          "", "Use the **model key** when looking up an item. P17, P31 and P38 each have more than one model. The last eight additions are P39 through P46.",
          "", "The [servo horn and screws](subparts/P03_horn.step) travel in D. The [servo lead](subparts/P03_cord.step) sits beside the servo in E. The provisional P23 set has separate [buffer](subparts/P23_chip.step), [disc](subparts/P23-disc.step) and [resistor](subparts/P23-resistor.step) models for the two small cases.",
          "", "## Editing a model", "",
@@ -51,14 +51,14 @@ def main():
             step=row["CAD"]
             glb=row["Visual"]
             src=source(k)
-            out.append(f'| <img src="{thumb}" width="96" alt="{k}"> | [{k}]({step}) | {name} | {count} | {pocket} | {dims} | [STEP]({step}) · [GLB]({glb}) · [Source]({src}) |')
+            out.append(f'| <img src="{thumb}" width="96" alt="{k}"> | [{k}]({step}) | {name} | {count} | {pocket} | {dims} | [STEP]({step}) · [FreeCAD](freecad/{k}.FCStd) · [Blender](blender/{k}.blend) · [GLB]({glb}) · [Source]({src}) |')
             terms=" ".join([k,name,pocket,category,bill[k]["Specification and packing notes"]])
             cards.append(f"""<article data-search="{escape(terms)}" data-zone="{escape(pocket)}">
 <a class="img" href="{thumb}"><img src="{thumb}" loading="lazy" alt="{escape(name)}"></a>
 <section><div class="code"><b>{k}</b><span>{escape(pocket)}</span></div>
 <h2>{escape(name)}</h2><p>{count} &nbsp; / &nbsp; {dims} mm</p>
 <p class="note">{escape(row['CAD assumptions'])}</p></section>
-<footer><a href="{step}" download>STEP ↓</a><a href="{glb}" download>GLB ↓</a><a href="{src}">Source</a></footer></article>""")
+<footer><a href="{step}" download>STEP ↓</a><a href="freecad/{k}.FCStd" download>FreeCAD</a><a href="blender/{k}.blend" download>Blender</a><a href="{glb}" download>GLB</a><a href="{src}">Source</a></footer></article>""")
     (COMP/"README.md").write_text("\n".join(out)+"\n")
     template=(ROOT/"tools/index-template.html").read_text()
     (COMP/"Browse.html").write_text(template.replace("<!-- cards -->","\n".join(cards)))

@@ -51,9 +51,20 @@ Use the Python interpreter that matches the installed FreeCAD 1.0 libraries. Thi
 
 ```sh
 FREECAD_LIB=/usr/lib/freecad/lib /usr/bin/python3 tools/build_freecad.py
+FREECAD_LIB=/usr/lib/freecad/lib /usr/bin/python3 tools/build_freecad_parts.py
 ```
 
-Run it after `build_contents.py`. If FreeCAD is unavailable, use the STEP outputs. Re-run [the supplied checks](verification.md) after updating outputs.
+Run both commands after `build_contents.py`. The second command writes one native document per model with each solid individually movable. If FreeCAD is unavailable, use the STEP outputs. Re-run [the supplied checks](verification.md) after updating outputs.
+
+### Blender component scenes
+
+Use the [individual Blender files](../components/blender) to edit an LED material, remove a cable, or change visible labels without separating a joined mesh. Each scene has a parent empty for moving the entire example and maintains millimetre scene units. Some visuals show an assortment. These visual files and the CAD models use separate sources. The overview scenes use locally embedded meshes. Blender may retain historical append paths in their asset metadata.
+
+To regenerate the individual scenes in Blender 4.3, run the following from the repository root. Append `-- P01` to rebuild only that board.
+
+```sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 2 -P tools/build_blender.py
+```
 
 ### Regenerate printed designs when needed
 
