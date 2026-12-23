@@ -14,7 +14,7 @@ P35,P35,TCRT5000 line sensors,2,piece,UR front,14.0,41.0,9.5,11,step/P35.step,..
 P03,P03,SG90 positional micro servos,4,piece,E + D (horns),32.4,12.3,28.47,2,step/P03.step,../design/Components/GLB/P03.glb,Servo body with 27.5 mounting pitch. Shaft at X −5.48. Horn kit and lead modeled separately.
 P24,P24,Pan-and-tilt bracket with screws,1,set,E,68.25,42.0,30.5,11,step/P24.step,../design/Components/GLB/P24.glb,Disassembled reference set with four loose screws. Check the purchased servo frame.
 P04,P04,3–6 V TT geared DC motors,2,piece,C,40.0,66.0,22.0,8,step/P04.step,../design/Components/GLB/P04.glb,"Axle along X through local origin. 40 span, Ø5.34 nominal. M3 holes 14.9 apart."
-P37,P37,Pairs of motor leads,2,pair,C,42.0,29.46,2.91,8,step/P37.step,../design/Components/GLB/P37.glb,One red/black pair. Coiled layout proxy. Count once per motor.
+P37,P37,Pairs of motor leads,2,pair,C,42.0,29.46,6.66,6,step/P37.step,../design/Components/GLB/P37.glb,One red/black pair in two turns at different heights. Count once per motor.
 P05,P05,65 mm rubber wheels,2,piece,D,26.0,65.0,65.0,4,step/P05.step,../design/Components/GLB/P05.glb,"Axle along X. 26 overall width, 65 tread diameter. Smooth 5.4 bore proxy, confirm flats."
 P06,P06,DRV8833 dual motor driver,1,piece,B,26.0,20.0,10.96,58,step/P06.step,../design/Components/GLB/P06.glb,Two rows of eight pins. 16.6 between rows. Carrier boards vary.
 P26,P26,TT motor mounting brackets,2,piece,C,12.0,37.0,22.0,1,step/P26.step,../design/Components/GLB/P26.glb,1.36 L bracket. Vertical hole pattern 20 × 14.6. Check actual pattern against motor.

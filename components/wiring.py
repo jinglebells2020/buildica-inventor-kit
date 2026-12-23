@@ -1,4 +1,5 @@
 """Perfboard, solderless board, and leads. All coordinates and lengths in mm."""
+from math import sqrt
 import cadquery as cq
 from .geometry import (Model, box, cyl, tube, stations, X, Z, WHITE, BLACK, INK,
                        GREY, STEEL, COPPER, GOLD, BLUE, RED, GREEN, YELLOW)
@@ -93,12 +94,30 @@ def oval(x,y,z,a,r,radius):
 
 
 def motor_lead():
-    m=Model("TT_lead_pair","One red/black pair. Coiled layout proxy. Count once per motor.")
+    m=Model("TT_lead_pair","One red/black pair in two turns at different heights. Count once per motor.")
     for j,shade in enumerate([RED,BLACK]):
-        r=14-j*1.9
-        m.add("Jacket",shade,tube(0,0,0,r+.73,r-.73,1.46))
-        m.add("Tail",shade,cyl(-19,-r,2.18,.73,36,X))
-        m.add("Bare_ends",COPPER,cyl(-21,-r,2.18,.38,2,X),cyl(17,-r,2.18,.38,4,X))
+        r=14
+        z=.73+3.55*j
+        rise=1.65
+        # Two tangent semicircles connected by a smooth ramp at the far side.
+        # The two conductors occupy different levels of the same 8.4 mm packet.
+        a=3
+        h=rise/2
+        radius=(a*a+h*h)/(2*h)
+        q=radius-sqrt(radius**2-(a/2)**2)
+        line=cq.Edge.makeLine
+        arc=cq.Edge.makeThreePointArc
+        spine=cq.Wire.assembleEdges([
+            line((-19,-r,z),(a,-r,z)),
+            arc((a,-r,z),(a+r,0,z),(a,r,z)),
+            arc((a,r,z),(a/2,r,z+q),(0,r,z+h)),
+            arc((0,r,z+h),(-a/2,r,z+rise-q),(-a,r,z+rise)),
+            arc((-a,r,z+rise),(-a-r,0,z+rise),(-a,-r,z+rise)),
+            line((-a,-r,z+rise),(17,-r,z+rise))
+        ])
+        jacket=cq.Solid.sweep(cq.Wire.makeCircle(.73,(-19,-r,z),X),[],spine,True,False)
+        m.add("Jacket",shade,jacket)
+        m.add("Bare_ends",COPPER,cyl(-21,-r,z,.38,2,X),cyl(17,-r,z+rise,.38,4,X))
     return m
 
 

@@ -57,7 +57,13 @@ def main(keys=()):
         index.append([k,row["Order ID"],row["Component"],row["Qty per kit"],row["Unit"],
                       locations[k],*size,len(obj.Solids()),f"step/{k}.step",
                       f"../design/Components/GLB/{k}.glb",model.note])
-    if not keys:
+    if keys and (COMP/"index.csv").is_file():
+        # A partial rebuild also refreshes those rows in an existing index.
+        with (COMP/"index.csv").open(encoding="utf-8-sig") as f:
+            old=list(csv.reader(f))[1:]
+        updated={row[0]:row for row in index}
+        index=[updated.get(row[0],row) for row in old]
+    if len(index)==len(rows):
         with (COMP/"index.csv").open("w",encoding="utf-8-sig",newline="") as f:
             w=csv.writer(f)
             w.writerow(["Model","Order ID","Item","Qty","Unit","Storage","X mm","Y mm","Z mm",
